@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resep Nusantara</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>  
+
+<header>
+    <h1>🍽 Resep Nusantara</h1>
+    <p>Kumpulan resep makanan Indonesia yang lezat</p>
+</header>
+
+<!-- Halaman sampul (tampil dulu) -->
+<section class="splash" id="splash">
+    <div class="splash-inner">
+        <img src="/foto/OPEN 2.png" alt="Sampul" class="splash-image" />
+        <p class="splash-text">Klik untuk mendapatkan resep</p>
+    </div>
+</section>
+
+<!-- Konten utama (disembunyikan sampai klik) -->
+<div id="main-content" style="display:none;">
+
+<section class="search-box">
+    <input type="text" id="search" placeholder="Cari resep...">
+</section>
+
+<section class="container">
+
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800" alt="Nasi Goreng">
+
+        <div class="content">
+            <h2>Nasi Goreng</h2>
+
+            <p>Nasi goreng khas Indonesia dengan cita rasa gurih.</p>
+
+            <button onclick="showRecipe(
+            'Nasi Goreng',
+            'Bahan:\n- Nasi\n- Telur\n- Bawang\n- Kecap\n\nCara Membuat:\n1. Tumis bawang.\n2. Masukkan telur.\n3. Tambahkan nasi.\n4. Beri kecap.\n5. Sajikan.'
+            )">Lihat Resep</button>
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <img src="/foto/sateee.webp" alt="Sate Ayam">
+
+        <div class="content">
+
+            <h2>Sate Ayam</h2>
+
+            <p>Sate ayam dengan bumbu kacang yang nikmat.</p>
+
+            <button onclick="showRecipe(
+            'Sate Ayam',
+            'Bahan:\n- Ayam\n- Tusuk sate\n- Kacang\n\nCara Membuat:\n1. Potong ayam.\n2. Tusuk sate.\n3. Bakar.\n4. Sajikan dengan bumbu kacang.'
+            )">Lihat Resep</button>
+
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <img src="/foto/redangggg.jpg" alt="Rendang">
+
+        <div class="content">
+
+            <h2>Rendang</h2>
+
+            <p>Masakan khas Padang yang mendunia.</p>
+
+            <button onclick="showRecipe(
+            'Rendang',
+            'Bahan:\n- Daging sapi\n- Santan\n- Cabai\n\nCara Membuat:\n1. Haluskan bumbu.\n2. Tambahkan santan.\n3. Masukkan daging.\n4. Masak hingga matang.'
+            )">Lihat Resep</button>
+
+        </div>
+
+    </div>
+    
+    <div class="card">
+
+        <img src="/foto/cotooo.jpeg" alt="Coto Makassar">
+
+        <div class="content">
+
+            <h2>Coto Makassar</h2>
+
+            <p>Masakan khas makassar.</p>
+
+            <button onclick="showRecipe(
+            'Rendang',
+            'Bahan:\n- Daging sapi\n- air\n- kacang tanah goreng\n- kayu manis \n- daun salam \n- sereh \n- daun jeruk \n- bawang merah dan putih \n- ketumbar \n- cabai merah \n- minyak goreng \n- ketumbar \n\nCara Membuat:\n1. Haluskan bumbu.\n2. rebus air.\n3. Masukkan daging.\n4. Masak hingga matang.'
+            )">Lihat Resep</button>
+
+        </div>
+
+    </div>
+
+    <div class="card">
+
+        <img src="/foto/pempek.jpg" alt="Coto Makassar">
+
+        <div class="content">
+
+            <h2>Pempek palembang</h2>
+
+            <p>Pempek dengan kuah cuko.</p>
+
+            <button onclick="showRecipe(
+            'Pempek',
+            'Bahan pempek:\n- daging ikan tenggiri giling 500grm\n- air es 350 ml\n- garam 2 sdt\n- kaldu jamur 1 sdt \n- tepung tapioka 350 gram \n- tepung terigu 2 sdm \n- telur secukupnya \n\n Bahan cuko:\n- gula merah 250 grm n\- air 500 ml \n- bawang ptih 3 siung \n- cabai hijau 50 buah \n- asam jawa 1sdm \n- daram 1sdt \n- ebi sangrai 1 sdm \n\nCara Membuat:\n1. campur ikan.\n2. tambah tepung.\n3. bentuk pempek.\n4. Rebus. \n5. goreng.'
+            )">Lihat Resep</button>
+
+        </div>
+
+</section>
+
+</div>
+
+<div class="modal" id="modal">
+
+    <div class="modal-box">
+
+        <span class="close" onclick="closeModal()">&times;</span>
+
+        <h2 id="title"></h2>
+
+        <pre id="recipe"></pre>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
